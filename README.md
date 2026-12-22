@@ -1,3 +1,5 @@
+> **SaveDeck · ARMSX2** · [对应分发版本的源码、接入改动、构建与许可说明](https://github.com/dvai/ARMSX2/tree/codex/savedeck-cfc3126/savedeck) · [SaveDeck 版本分支](https://github.com/dvai/ARMSX2/tree/codex/savedeck-cfc3126)
+
 # ARMSX2 — Native ARM64 JIT Fork of PCSX2
 [![All Platforms](https://img.shields.io/github/actions/workflow/status/ARMSX2/ARMSX2/build-all.yml?branch=master&label=All%20Platforms)](https://github.com/ARMSX2/ARMSX2/actions/workflows/build-all.yml)
 
