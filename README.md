@@ -1,3 +1,5 @@
+> **SaveDeck · ARMSX2** — [Android 接入源码、版本、构建和许可说明](savedeck/README.md) · [上游原始提交](https://github.com/ARMSX2/ARMSX2/tree/cfc31261f047a79147de508d16b574cca1b7b891)
+
 # ARMSX2 — Native ARM64 JIT Fork of PCSX2
 [![All Platforms](https://img.shields.io/github/actions/workflow/status/ARMSX2/ARMSX2/build-all.yml?branch=master&label=All%20Platforms)](https://github.com/ARMSX2/ARMSX2/actions/workflows/build-all.yml)
 
